@@ -1,0 +1,14 @@
+package re.com.model.dto.category;
+
+import lombok.*;
+
+@AllArgsConstructor
+@NoArgsConstructor
+@Getter
+@Setter
+@Builder
+public class ResponseWrapper<T> {
+    private String message;
+    private int code;
+    private T data;
+}
